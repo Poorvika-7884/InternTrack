@@ -1,0 +1,8 @@
+node_modules/
+.env
+dist/
+.DS_Store
+backend/applications.json
+backend/users.json
+backend/server_backup.js
+frontend/app_backup.jsx
