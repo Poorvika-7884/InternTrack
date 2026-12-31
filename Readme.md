@@ -170,4 +170,4 @@ InternTrack provides a simple and organized platform for students to manage inte
 ![application](screenshots/application.png)
 
 ### Application List
-![application list](screenshots/application list.png)
+![Application List](screenshots/application%20list.png)
