@@ -167,7 +167,7 @@ InternTrack provides a simple and organized platform for students to manage inte
 ![dashboard](screenshots/dashboard.png)
 
 ### Add Application
-![Application](screenshots/add-application.png)
+![application](screenshots/application.png)
 
 ### Application List
-![application list](screenshots/applications.png)
+![application list](screenshots/application list.png)
