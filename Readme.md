@@ -157,3 +157,17 @@ https://github.com/Poorvika-7884/InternTrack
 ## 10. Conclusion
 
 InternTrack provides a simple and organized platform for students to manage internship applications. It helps students maintain application records and track their progress efficiently.
+
+## 6. Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Add Application
+![Add Application](screenshots/add-application.png)
+
+### Application List
+![Application List](screenshots/applications.png)
