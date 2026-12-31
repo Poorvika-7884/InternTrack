@@ -171,3 +171,15 @@ InternTrack provides a simple and organized platform for students to manage inte
 
 ### Application List
 ![Application List](screenshots/application%20list.png)
+
+## AI Development Experience – Code0
+
+During the development of InternTrack, Code0 was used as an AI-assisted development tool. It helped me understand code, develop features, solve errors, and improve the application. It also supported my learning of full-stack web development.
+
+### Specific Tasks Performed Using Code0
+
+1. **Frontend Development:** Used Code0 for assistance in creating React components and designing the application interface.
+2. **Backend Development:** Used Code0 for assistance with Node.js, Express.js, and API development.
+3. **Database Integration:** Used Code0 for guidance on connecting MongoDB Atlas and managing application data.
+4. **Debugging:** Used Code0 to identify errors and find solutions during development.
+5. **Code Explanation:** Used Code0 to understand the project code and improve my knowledge of full-stack development.
